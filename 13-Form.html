@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- T%ake border around form -->
+    <form action="#">
+        <fieldset widht="50px">
+            <legend>study for lesson FORM</legend>// For title
+
+            <!-- have Arttribute 2: value and  placeholder-->
+            <label for="">Input name</label>//title for textfield
+            <input type="text" placeholder="Enter your name"><br><br><br>
+            <label for="">Input Password</label>
+            <input type="password" placeholder="Enter Password"><br><br><br>
+            <label for="">Input hidden field:</label>
+            <input type="hidden"><br><br><br>//លាក់ប្រអប់តែទិន្នន័យនៅ store  simple
+            <label for="">Submit</label>
+            <input type="submit" value="Save"><br><br><br>//send data to orther page
+
+            <!-- Button -->
+            <button type="button">Button</button>//Use for function not send data
+            <button type="submit">submit</button>//same input: send data to orther page 
+            <button type="reset">Reset</button><br><br><br>//Clear data in textfield
+
+            <!-- Radio only one have name same all-->
+            <input type="radio" name="gender" value="Female" id="">Female
+            <input type="radio" name="gender" value="Male" id="">Male
+            <input type="radio" name="gender" value="Other" id="">Other <br><br><br>
+
+            <!-- CheckBox seclect all data have  name sane all  -->
+            <input type="checkbox" name="brand" id="" value="Coca">Coca
+            <input type="checkbox" name="brand" id="" value="sting">sting
+            <input type="checkbox" name="brand" id="" value="Pepsi">Pepsi <br><br><br>
+
+            <!-- Dropdown List-->
+            <select name="country" id="">
+                <option value="cambodaia">cambodia </option>
+                <option value="loa">Loa</option>
+                <option value="english">English</option>
+            </select><br><br><br>
+
+         <!--more description  -->\
+         <textarea name="Description" rows="10" cols="50" id="">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur, alias. Aliquid dolorum inventore id aspernatur hic vero accusamus. Necessitatibus est id aperiam iusto vitae, laboriosam adipisci non consectetur dolorum similique.
+         Illo rem pariatur maxime asperiores libero ab quod, quo natus suscipit error laudantium excepturi enim odit hic voluptates expedita molestias, repudiandae explicabo cum incidunt odio quas corrupti. Accusantium, quas necessitatibus? </textarea><br><br><br>
+         <input type="data" name="" id="">
+         <input type="data" name="" id=""><br><br><br>
+
+         <label for="email">Email</label>
+         <input type="email" name="email" placeholder="Enter email" id=""><br><br>
+
+         <!-- upload image -->
+          <input type="file" name="image" id=""><br><br>
+
+          <select name="" id="">
+            <!-- optgroup=leader have child 3-->
+            <optgroup label="Asean">
+                <option value="cambodia">cambodia</option>
+                <option value="loa">Loa</option>
+                <option value="english">English</option>
+            </optgroup>
+            <!-- optgroup=leader have child 3-->
+            <optgroup>
+                <option value="cambodia">cambodia</option>
+                <option value="loa">Loa</option>
+                <option value="english">English</option>
+            </optgroup>
+          </select>
+     </fieldset>
+    </form>
+</body>
+</html> v 
